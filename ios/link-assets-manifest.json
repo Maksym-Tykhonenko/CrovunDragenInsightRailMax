@@ -1,0 +1,33 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "CrovunDragenInsightRailSrc/CrovunDragenInsightRailAssets/CrovunDragenInsightRailFonts/InriaSerif-Bold.ttf",
+      "sha1": "6d472f4c54a66c4f3d102a4523020066149390ae"
+    },
+    {
+      "path": "CrovunDragenInsightRailSrc/CrovunDragenInsightRailAssets/CrovunDragenInsightRailFonts/InriaSerif-Regular.ttf",
+      "sha1": "c9a699f48f08554a42ffea5772ac3d456affb8a6"
+    },
+    {
+      "path": "CrovunDragenInsightRailSrc/CrovunDragenInsightRailAssets/CrovunDragenInsightRailFonts/InknutAntiqua-Bold.ttf",
+      "sha1": "4a27509c19fbd7b8aaf6e4776c51e8905c70908c"
+    },
+    {
+      "path": "CrovunDragenInsightRailSrc/CrovunDragenInsightRailAssets/CrovunDragenInsightRailFonts/SFProText-Semibold.ttf",
+      "sha1": "9560ae412d73c7c9af72333db50464b4e597b0f9"
+    },
+    {
+      "path": "CrovunDragenInsightRailSrc/CrovunDragenInsightRailAssets/CrovunDragenInsightRailFonts/InknutAntiqua-Regular.ttf",
+      "sha1": "55cac314b62522af19c4e7ba38186e087635612e"
+    },
+    {
+      "path": "CrovunDragenInsightRailSrc/CrovunDragenInsightRailAssets/CrovunDragenInsightRailFonts/SFProText-Regular.ttf",
+      "sha1": "b4893462f2289df6978f9462a63db9e64bcc9342"
+    },
+    {
+      "path": "CrovunDragenInsightRailSrc/CrovunDragenInsightRailAssets/CrovunDragenInsightRailFonts/Imbue14pt-Bold.ttf",
+      "sha1": "c8ac0d69ad7ede20cea5411730065621c12c2aa8"
+    }
+  ]
+}
